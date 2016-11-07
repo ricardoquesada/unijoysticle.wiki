@@ -23,20 +23,20 @@ $ make -j8
 
 After generating a release build do:
 
-- run `macdeployqt unijoysticle_controller.app -codesign=identity -appstore-compliant`
+- run `macdeployqt "UniJoystiCle Controller.app" -codesign=identity -appstore-compliant`
 
 Example:
 ```
 $ cd bin/
-$ macdeployqt unijoysticle_controller.app -codesign="Mac Developer: Ricardo Quesada" -appstore-compliant
+$ macdeployqt "UniJoystiCle Controller.app" -codesign="Mac Developer: Ricardo Quesada" -appstore-compliant
 ```
 
 Alternatively, you can run `codesign` manually (in case macdeployqt crashes... which happens):
 Example:
 ```
 $ cd bin/
-$ macdeployqt unijoysticle_controller.app -appstore-compliant
-$ codesign -s "Mac Developer: Ricardo Quesada" -v --deep unijoysticle_controller.app
+$ macdeployqt "UniJoystiCle Controller.app" -appstore-compliant
+$ codesign -s "Mac Developer: Ricardo Quesada" -v --deep "UniJoystiCle Controller.app"
 ```
 
 And then generate the DMG of the unijoysticle_controller-0.4.0 folder manually using [Disk Utility](http://stackoverflow.com/questions/367751/creating-a-dmg)
