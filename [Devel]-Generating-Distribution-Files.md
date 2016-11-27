@@ -50,11 +50,12 @@ After generating a release build do:
 ```
 $ mkdir unijoysticle_controller-0.4.0
 $ cd unijoysticle_controller-0.4.0
-$ mv ../../unijoysticle_controller.exe .
+$ mv ../unijoysticle_controller.exe .
 $ windeployqt.exe unijoysticle_controller.exe --no-quick-import
 $ cp /c/Qt/5.7/mingw53_32/bin/libgcc_s_dw2-1.dll .
 $ cp /c/Qt/5.7/mingw53_32/bin/libwinpthread-1.dll .
 $ cp /c/Qt/5.7/mingw53_32/bin/libstdc++-6.dll .
+$ cp -R /c/Qt/5.7/mingw53_32/plugins/gamepads .
 $ cd ..
 $ zip -r unijoysticle_controller-0.4.0.win32.zip unijoysticle_controller-0.4.0
 ```
