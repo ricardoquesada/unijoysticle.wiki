@@ -26,7 +26,11 @@ After generating a release build do:
 ```
 $ cd bin/
 $ macdeployqt "UniJoystiCle Controller.app" -appstore-compliant
-$ cp ~/Qt/5.8/clang_64/plugins/gamepads .
+$ cd UniJoystiCle\ Controller.app/Contents/PlugIns
+$ mkdir gamepads
+$ cd gamepads
+$ cp ~/Qt/5.8/clang_64/plugins/gamepads/libdarwingamepad.dylib .
+$ cd ../../../..
 $ codesign -s "Mac Developer: Ricardo Quesada" -v --deep "UniJoystiCle Controller.app"
 ```
 
